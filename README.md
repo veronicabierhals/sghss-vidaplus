@@ -56,7 +56,17 @@ npx cypress open
 - Cypress (testes)
 - JSON (mocks de dados)
 
-## Autores
+## Logins de acesso
+
+Os usuários e senhas para login estão disponíveis no arquivo:
+
+```
+src\services\mock\usuarios.json
+```
+
+Utilize os dados desse arquivo para acessar o sistema com os diferentes perfis (paciente, profissional e administrador).
+
+## Autor
 
 - Veronica Veiga Bierhals
 - RU 3614667
