@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "login": "paciente1",
+    "senha": "1234",
+    "tipo": "paciente",
+    "nome": "João da Silva"
+  },
+  {
+    "id": 2,
+    "login": "profissional1",
+    "senha": "1234",
+    "tipo": "profissional",
+    "nome": "Dra. Maria Oliveira"
+  },
+  {
+    "id": 3,
+    "login": "admin1",
+    "senha": "1234",
+    "tipo": "administrador",
+    "nome": "Administrador"
+  }
+]

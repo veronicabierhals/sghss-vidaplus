@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "pacienteId": 1,
+    "profissionalId": 1,
+    "data": "2025-09-10",
+    "tipo": "Hemograma",
+    "resultado": "Normal"
+  },
+  {
+    "id": 2,
+    "pacienteId": 1,
+    "profissionalId": 1,
+    "data": "2025-08-15",
+    "tipo": "Raio-X",
+    "resultado": "Sem alterações"
+  },
+  {
+    "id": 3,
+    "pacienteId": 2,
+    "profissionalId": 1,
+    "data": "2025-07-20",
+    "tipo": "Ultrassom",
+    "resultado": "Alteração detectada"
+  }
+]

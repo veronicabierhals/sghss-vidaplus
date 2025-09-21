@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "pacienteId": 1,
+    "descricao": "Fisioterapia pós-operatória",
+    "data": "2025-08-01"
+  },
+  {
+    "id": 2,
+    "pacienteId": 1,
+    "descricao": "Uso de antibióticos",
+    "data": "2025-07-15"
+  },
+  {
+    "id": 3,
+    "pacienteId": 2,
+    "descricao": "Tratamento para hipertensão",
+    "data": "2025-06-10"
+  }
+]

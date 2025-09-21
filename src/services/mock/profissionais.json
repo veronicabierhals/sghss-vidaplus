@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nome": "Dr. Carlos Mendes",
+    "especialidade": "Clínico Geral",
+    "agenda": [
+      "2025-09-20 09:00",
+      "2025-09-21 14:00"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Dra. Ana Souza",
+    "especialidade": "Cardiologia",
+    "agenda": [
+      "2025-09-20 10:00",
+      "2025-09-22 15:00"
+    ]
+  }
+]

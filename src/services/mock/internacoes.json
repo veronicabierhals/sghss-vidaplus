@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "pacienteId": 1,
+    "leito": "101A",
+    "status": "Internada"
+  },
+  {
+    "id": 2,
+    "pacienteId": 2,
+    "leito": "202B",
+    "status": "Alta Programada"
+  },
+  {
+    "id": 3,
+    "pacienteId": 3,
+    "leito": "305C",
+    "status": "Internada"
+  }
+]

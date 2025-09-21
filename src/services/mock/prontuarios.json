@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "profissionalId": 1,
+    "pacienteId": 1,
+    "infoClinicas": "Paciente apresenta quadro de dor abdominal. Realizado exame físico e solicitado ultrassom.",
+    "dataAtualizacao": "2025-09-15"
+  },
+  {
+    "id": 2,
+    "profissionalId": 1,
+    "pacienteId": 2,
+    "infoClinicas": "Paciente em acompanhamento para hipertensão. Medicação ajustada.",
+    "dataAtualizacao": "2025-09-10"
+  }
+]
