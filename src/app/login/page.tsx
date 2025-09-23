@@ -11,7 +11,6 @@ export default function LoginPage () {
   const [erro, setErro] = useState('')
   const router = useRouter()
 
-  // Adiciona a classe ao body ao montar o componente
   useEffect(() => {
     document.body.classList.add('login-bg')
     return () => {
@@ -39,41 +38,67 @@ export default function LoginPage () {
 
   return (
     <LoginLayout>
-      <div className='bg-green-950 bg-opacity-80 shadow-xl rounded-2xl p-10 text-center'>
-        <h1 className='text-3xl font-bold mb-8 text-white'>VidaPlus</h1>
+      <div
+        className='
+          bg-green-950 bg-opacity-80 shadow-xl rounded-2xl
+          p-6 sm:p-8 md:p-10
+          w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl
+          mx-auto
+        '
+      >
+        <h1 className='text-2xl sm:text-3xl md:text-4xl font-bold mb-6 sm:mb-8 text-center text-white'>
+          VidaPlus
+        </h1>
 
         <form onSubmit={handleSubmit} className='space-y-4 text-left'>
-          {erro && <p className='text-bold text-red-500 mb-2'>{erro}</p>}
+          {erro && (
+            <p className='text-bold text-red-500 mb-2 text-sm sm:text-base'>
+              {erro}
+            </p>
+          )}
 
           <div>
-            <label className='block text-sm font-medium mb-1 text-white'>
+            <label className='block text-sm sm:text-base font-medium mb-1 text-white'>
               Login
             </label>
             <input
               type='text'
               value={login}
               onChange={e => setLogin(e.target.value)}
-              className='w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-500 focus:outline-none'
+              className='
+                w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2
+                focus:ring-2 focus:ring-green-500 focus:outline-none
+                text-sm sm:text-base
+              '
               required
             />
           </div>
 
           <div>
-            <label className='block text-sm font-medium mb-1 text-white'>
+            <label className='block text-sm sm:text-base font-medium mb-1 text-white'>
               Senha
             </label>
             <input
               type='password'
               value={senha}
               onChange={e => setSenha(e.target.value)}
-              className='w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-500 focus:outline-none'
+              className='
+                w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2
+                focus:ring-2 focus:ring-green-500 focus:outline-none
+                text-sm sm:text-base
+              '
               required
             />
           </div>
 
           <button
             type='submit'
-            className='w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition'
+            className='
+              w-full bg-green-600 text-white py-2 sm:py-3
+              rounded-lg sm:rounded-xl font-semibold
+              hover:bg-green-700 transition
+              text-sm sm:text-base
+            '
           >
             Entrar
           </button>
